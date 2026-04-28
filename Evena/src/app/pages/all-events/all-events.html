@@ -1,0 +1,9 @@
+<div class="container-todos-eventos">
+  <h1 style="color: white; padding: 20px;">Todos os Eventos</h1>
+  
+  <div class="grid-eventos">
+     @for (item of listaTotal; track item.id) {
+        <app-card-evento [dadosEvento]="item"></app-card-evento>
+     }
+  </div>
+</div>
